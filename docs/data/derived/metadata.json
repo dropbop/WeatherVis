@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T15:34:23.522059+00:00",
+  "generatedAt": "2026-12-06T15:37:25.939287+00:00",
   "station": "USW00012918",
   "units": "standard",
   "startDate": "1990-01-01",
-  "endDate": "2026-12-01",
-  "rowCount": 13484,
-  "paddedDays": 9,
+  "endDate": "2026-12-02",
+  "rowCount": 13485,
+  "paddedDays": 0,
   "fetchMode": "incremental",
   "yearsFetched": [
     2024,
