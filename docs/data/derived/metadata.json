@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:28:43.647220+00:00",
+  "generatedAt": "2027-01-01T14:55:14.672087+00:00",
   "station": "USW00012918",
   "units": "standard",
   "startDate": "1990-01-01",
@@ -8,8 +8,8 @@
   "paddedDays": 0,
   "fetchMode": "incremental",
   "yearsFetched": [
-    2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
